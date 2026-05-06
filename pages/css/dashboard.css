@@ -1,0 +1,41 @@
+body {
+        max-width: 400px;
+        margin: 50px auto;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+    }
+    form {
+        width: 400px;
+        border: solid 1px #ddd;
+        border-radius:6px;
+        background-color: #f9f9f9f9;
+        padding: 20px;
+        text-align: center;
+    }
+
+    input{
+        padding: 15px;
+        border: solid 1px #ccc;
+        border-radius: 5.5px;
+        width: 100%;
+        box-sizing:border-box;
+        margin:8px 0;
+    }
+
+    button {
+        background-color:rgba(60, 169, 32, 0.98);
+        color: white;
+        border: solid 1px #ccc;
+        border-radius: 5.5px;
+        padding: 15px;
+        cursor: pointer;
+        width: 100%;
+        margin:8px 0;
+    }
+    button:hover {
+        background-color:rgba(86, 208, 55, 0.98);
+    }
+
+    span {
+        margin-left: auto;
+    }
